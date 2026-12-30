@@ -2,7 +2,7 @@
 
 **English | [中文](./README.cn.md)**
 
-> A collection of 11 AI Agent Skills built around the full research workflow, academic career development, and general-purpose thinking.
+> A collection of 12 AI Agent Skills built around the full research workflow, academic career development, and general-purpose thinking.
 
 Together they cover a practical loop: **read papers → think through problems → do research → write papers → apply for funding → build a knowledge base**. The collection also includes graduate-career guidance, Chinese official-document writing, clear explanation, and a general thinking toolkit.
 
@@ -13,7 +13,7 @@ Each Skill is a reusable professional workflow written for an AI Agent. It defin
 > [!IMPORTANT]
 > This repository is a **navigation hub, not an installable Skill bundle**. The old monorepo files have been removed from the current branch. Always use the standalone repositories below for the latest versions, installation instructions, issues, and contributions. The former bundle remains recoverable from Git history.
 
-The original `research-skillbox` monorepo was split into 11 standalone repositories on **November 3, 2026**. [research-blue-team](https://github.com/windyvictor/research-blue-team) was published later, after that split, and is included in the current directory. The earlier `paper-deep-reading` Skill has been replaced by [research-paper-reading](https://github.com/windyvictor/research-paper-reading), which merges broad and deep reading into one Skill. On **December 30, 2026**, `academic-deai-writing` was merged into [writing-research-papers](https://github.com/windyvictor/writing-research-papers) and its repository was retired, and `socratic-reading` was renamed [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading). Each Skill now has its own release history, bilingual README, tests or evaluation cases where applicable, and installation entry point.
+The original `research-skillbox` monorepo was split into 11 standalone repositories on **November 3, 2026**. [research-blue-team](https://github.com/windyvictor/research-blue-team) was published later, after that split, and is included in the current directory. The earlier `paper-deep-reading` Skill has been replaced by [research-paper-reading](https://github.com/windyvictor/research-paper-reading), which merges broad and deep reading into one Skill. On **December 30, 2026**, `academic-deai-writing` was merged into [writing-research-papers](https://github.com/windyvictor/writing-research-papers) and its repository was retired, and `socratic-reading` was renamed [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading). Card review was split out of [zettelkasten-notes](https://github.com/windyvictor/zettelkasten-notes) into the new [zettelkasten-review](https://github.com/windyvictor/zettelkasten-review). Each Skill now has its own release history, bilingual README, tests or evaluation cases where applicable, and installation entry point.
 
 The former `ai-research-methodology` Skill is no longer maintained as a separate entry point. Its useful material has been integrated into the relevant reading, writing, grant, research, and career Skills.
 
@@ -32,6 +32,7 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 | [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading) | Use Socratic questioning and analytical reading for books, including single chapters and textbooks. |
 | [writing-research-papers](https://github.com/windyvictor/writing-research-papers) | Write and revise research papers, literature reviews, submissions, and reviewer responses from traceable evidence, and clean up formulaic prose without changing the science. |
 | [zettelkasten-notes](https://github.com/windyvictor/zettelkasten-notes) | Turn reading and ideas into reusable, connected notes that support future writing. |
+| [zettelkasten-review](https://github.com/windyvictor/zettelkasten-review) | Check draft cards against their sources and pass on only the ones that need the user's judgment. |
 
 ## Choose a Skill by scenario
 
@@ -44,6 +45,7 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 | Challenge the deciding claims in an idea, experiment, proof, paper, or grant | [research-blue-team](https://github.com/windyvictor/research-blue-team) |
 | Prepare a grant or project proposal | [grant-proposal-ai](https://github.com/windyvictor/grant-proposal-ai) |
 | Turn reading and ideas into a durable knowledge system | [zettelkasten-notes](https://github.com/windyvictor/zettelkasten-notes) |
+| Review draft cards or work through a backlog of AI-written drafts | [zettelkasten-review](https://github.com/windyvictor/zettelkasten-review) |
 | Read a book through inspectional, analytical, or syntopical reading | [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading) |
 | Navigate graduate research, advisor collaboration, publishing, or academic careers | [graduate-research-career](https://github.com/windyvictor/graduate-research-career) |
 | Explain a difficult concept, mechanism, or process clearly | [clear-explainer](https://github.com/windyvictor/clear-explainer) |
@@ -70,7 +72,7 @@ git clone https://github.com/windyvictor/research-paper-reading.git
 
 Replace `research-paper-reading` with the Skill you need. See each repository's README for platform-specific installation and usage.
 
-Thank you for visiting and starring this project. This public hub preserves the collection's identity and history while the 11 Skills continue to evolve independently.
+Thank you for visiting and starring this project. This public hub preserves the collection's identity and history while the 12 Skills continue to evolve independently.
 
 ## License and historical material
 
