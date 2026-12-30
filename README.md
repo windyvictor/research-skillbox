@@ -13,7 +13,7 @@ Each Skill is a reusable professional workflow written for an AI Agent. It defin
 > [!IMPORTANT]
 > This repository is a **navigation hub, not an installable Skill bundle**. The old monorepo files have been removed from the current branch. Always use the standalone repositories below for the latest versions, installation instructions, issues, and contributions. The former bundle remains recoverable from Git history.
 
-The original `research-skillbox` monorepo was split into 11 standalone repositories on **November 3, 2026**. [research-blue-team](https://github.com/windyvictor/research-blue-team) was published later, after that split, and is included in the current directory. Each Skill now has its own release history, bilingual README, tests or evaluation cases where applicable, and installation entry point.
+The original `research-skillbox` monorepo was split into 11 standalone repositories on **November 3, 2026**. [research-blue-team](https://github.com/windyvictor/research-blue-team) was published later, after that split, and is included in the current directory. The earlier `paper-deep-reading` Skill has been replaced by [research-paper-reading](https://github.com/windyvictor/research-paper-reading), which merges broad and deep reading into one Skill. Each Skill now has its own release history, bilingual README, tests or evaluation cases where applicable, and installation entry point.
 
 The former `ai-research-methodology` Skill is no longer maintained as a separate entry point. Its useful material has been integrated into the relevant reading, writing, grant, research, and career Skills.
 
@@ -27,7 +27,7 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 | [graduate-research-career](https://github.com/windyvictor/graduate-research-career) | Provide actionable guidance for graduate research, advisor collaboration, publishing, and academic careers. |
 | [grant-proposal-ai](https://github.com/windyvictor/grant-proposal-ai) | Plan and write evidence-grounded grant proposals under current program requirements. |
 | [modern-thinking-toolkit](https://github.com/windyvictor/modern-thinking-toolkit) | Apply a small set of suitable models to complex decisions, systems, games, learning, and critical thinking. |
-| [paper-deep-reading](https://github.com/windyvictor/paper-deep-reading) | Read and critically analyse academic papers with explicit source and evidence boundaries. |
+| [research-paper-reading](https://github.com/windyvictor/research-paper-reading) | Read academic papers broadly or closely: explain the method, check proofs and experiments, and identify research gaps and directions. |
 | [research-blue-team](https://github.com/windyvictor/research-blue-team) | Challenge the claims that decide the work — an idea, an experiment, a proof, a paper, a grant — and calibrate every objection by whether it would change a decision. |
 | [research-copilot](https://github.com/windyvictor/research-copilot) | Collaborate rigorously on proofs, research design, algorithms, experiments, novelty, and reproducibility. |
 | [socratic-reading](https://github.com/windyvictor/socratic-reading) | Use Socratic questioning and analytical reading for books and long-form materials. |
@@ -38,7 +38,7 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 
 | I want to… | Start with |
 |---|---|
-| Read a paper closely, inspect its methods and evidence, or compare several papers | [paper-deep-reading](https://github.com/windyvictor/paper-deep-reading) |
+| Read papers broadly or closely, check proofs and experiments, or decide which paper deserves a close read | [research-paper-reading](https://github.com/windyvictor/research-paper-reading) |
 | Write a paper, literature review, submission, or reviewer response | [writing-research-papers](https://github.com/windyvictor/writing-research-papers) |
 | Remove formulaic AI-style prose without changing scientific meaning | [academic-deai-writing](https://github.com/windyvictor/academic-deai-writing) |
 | Work on a proof, research idea, algorithm, experiment, novelty claim, or reproduction | [research-copilot](https://github.com/windyvictor/research-copilot) |
@@ -53,10 +53,10 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 
 ## Example workflows
 
-- **From papers to a literature review:** `paper-deep-reading` → `zettelkasten-notes` → `writing-research-papers`
+- **From papers to a literature review:** `research-paper-reading` → `zettelkasten-notes` → `writing-research-papers`
 - **From a research idea to a grant proposal:** `research-copilot` → `research-blue-team` → `grant-proposal-ai` → `academic-deai-writing`
 - **From a book to reusable writing material:** `socratic-reading` → `zettelkasten-notes` → `writing-research-papers`
-- **From a technical result to a clear presentation:** `research-copilot` or `paper-deep-reading` → `clear-explainer`
+- **From a technical result to a clear presentation:** `research-copilot` or `research-paper-reading` → `clear-explainer`
 - **Before standing by a paper or grant claim:** `writing-research-papers` or `grant-proposal-ai` → `research-blue-team`
 
 ## Which repository should I use?
@@ -66,10 +66,10 @@ The former `ai-research-methodology` Skill is no longer maintained as a separate
 - Use this repository as a stable directory and historical record.
 
 ```bash
-git clone https://github.com/windyvictor/paper-deep-reading.git
+git clone https://github.com/windyvictor/research-paper-reading.git
 ```
 
-Replace `paper-deep-reading` with the Skill you need. See each repository's README for platform-specific installation and usage.
+Replace `research-paper-reading` with the Skill you need. See each repository's README for platform-specific installation and usage.
 
 Thank you for visiting and starring this project. This public hub preserves the collection's identity and history while the 12 Skills continue to evolve independently.
 
