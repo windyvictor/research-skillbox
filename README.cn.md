@@ -2,7 +2,7 @@
 
 **[English](./README.md) | 中文**
 
-> 一套围绕科研全流程、学术职业发展与通用思维构建的 12 个 AI Agent Skills。
+> 一套围绕科研全流程、学术职业发展与通用思维构建的 11 个 AI Agent Skills。
 
 它们共同覆盖一条完整的实践链路：**读文献 → 想问题 → 做研究 → 写论文 → 报项目 → 建知识库**。此外还包括研究生涯指导、公文与职场写作、清晰解释和通用思维工具。
 
@@ -11,17 +11,16 @@
 ## 状态说明
 
 > [!IMPORTANT]
-> 本仓库是**导航页，不是可安装的技能合集**。旧合集文件已从当前分支移除。最新版、安装说明、问题反馈和参与修改，均以下方 12 个独立仓库为准。旧合集仍可从 Git 历史恢复。
+> 本仓库是**导航页，不是可安装的技能合集**。旧合集文件已从当前分支移除。最新版、安装说明、问题反馈和参与修改，均以下方 11 个独立仓库为准。旧合集仍可从 Git 历史恢复。
 
-原 `research-skillbox` 合集已于 **2026 年 11 月 3 日**拆分为 11 个独立仓库。[research-blue-team](https://github.com/windyvictor/research-blue-team) 在该次拆分之后另行发布，并列入当前目录。原 `paper-deep-reading` 已由 [research-paper-reading](https://github.com/windyvictor/research-paper-reading) 取代，泛读与精读合并为一个技能。每个技能现在独立维护版本历史、中英文 README、适用的测试或评测案例，以及安装入口。
+原 `research-skillbox` 合集已于 **2026 年 11 月 3 日**拆分为 11 个独立仓库。[research-blue-team](https://github.com/windyvictor/research-blue-team) 在该次拆分之后另行发布，并列入当前目录。原 `paper-deep-reading` 已由 [research-paper-reading](https://github.com/windyvictor/research-paper-reading) 取代，泛读与精读合并为一个技能。**2026 年 12 月 30 日**，`academic-deai-writing` 并入 [writing-research-papers](https://github.com/windyvictor/writing-research-papers)，原仓库不再保留；`socratic-reading` 改名为 [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading)。每个技能现在独立维护版本历史、中英文 README、适用的测试或评测案例，以及安装入口。
 
 原 `ai-research-methodology` 不再作为独立技能维护；其中有效内容已经分别融入论文阅读、论文写作、基金申请、科研协作和科研生涯技能。
 
-## 当前维护的 12 个技能
+## 当前维护的 11 个技能
 
 | 技能 | 用途 |
 |---|---|
-| [academic-deai-writing](https://github.com/windyvictor/academic-deai-writing) | 在保留事实、限定、引用和作者声音的前提下，修订科研文本并清理模板化表达。 |
 | [ai-gongwen-writing](https://github.com/windyvictor/ai-gongwen-writing) | 根据文种、受众和行动目标起草或修改公文与职场材料。 |
 | [clear-explainer](https://github.com/windyvictor/clear-explainer) | 诊断理解卡点，用文字、图表、交互网页或视频讲清概念、机制和流程。 |
 | [graduate-research-career](https://github.com/windyvictor/graduate-research-career) | 为研究生涯、导师协作、论文发表和学术职业选择提供可执行建议。 |
@@ -30,8 +29,8 @@
 | [research-paper-reading](https://github.com/windyvictor/research-paper-reading) | 泛读或精读学术论文：讲清方法，核对证明与实验，并指出研究缺口、本文不足与后续方向。 |
 | [research-blue-team](https://github.com/windyvictor/research-blue-team) | 挑战选题、实验、证明、论文与基金申请中的核心主张，并按是否改变结论校准质疑强度。 |
 | [research-copilot](https://github.com/windyvictor/research-copilot) | 严谨协作完成证明、研究设计、算法实验、创新性分析和复现核验。 |
-| [socratic-reading](https://github.com/windyvictor/socratic-reading) | 用苏格拉底追问与分析阅读法带读书籍和长篇材料。 |
-| [writing-research-papers](https://github.com/windyvictor/writing-research-papers) | 根据可回溯证据撰写和修改论文、综述、投稿材料与审稿回复。 |
+| [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading) | 用苏格拉底追问与分析阅读法带读书籍，包括单独的章节和教材。 |
+| [writing-research-papers](https://github.com/windyvictor/writing-research-papers) | 根据可回溯证据撰写和修改论文、综述、投稿材料与审稿回复，并清理模板化表达。 |
 | [zettelkasten-notes](https://github.com/windyvictor/zettelkasten-notes) | 把阅读与思考沉淀为可复用、可连接并能支持长期写作的卡片。 |
 
 ## 按使用场景选择技能
@@ -40,12 +39,12 @@
 |---|---|
 | 泛读或精读论文、核对证明与实验，或判断哪篇值得细读 | [research-paper-reading](https://github.com/windyvictor/research-paper-reading) |
 | 撰写论文、文献综述、投稿材料或审稿回复 | [writing-research-papers](https://github.com/windyvictor/writing-research-papers) |
-| 去掉科研文本的模板化 AI 味，同时保留科学含义 | [academic-deai-writing](https://github.com/windyvictor/academic-deai-writing) |
+| 去掉科研文本的模板化 AI 味，同时保留科学含义 | [writing-research-papers](https://github.com/windyvictor/writing-research-papers) |
 | 推导证明、分析研究想法、设计算法实验、查新或复现 | [research-copilot](https://github.com/windyvictor/research-copilot) |
 | 挑战选题、实验、证明、论文或基金申请中的核心主张，并按是否改变结论校准质疑 | [research-blue-team](https://github.com/windyvictor/research-blue-team) |
 | 准备基金或课题申请书 | [grant-proposal-ai](https://github.com/windyvictor/grant-proposal-ai) |
 | 把阅读与思考沉淀为长期可用的知识系统 | [zettelkasten-notes](https://github.com/windyvictor/zettelkasten-notes) |
-| 用检视阅读、分析阅读或主题阅读读一本书 | [socratic-reading](https://github.com/windyvictor/socratic-reading) |
+| 用检视阅读、分析阅读或主题阅读读一本书 | [socratic-book-reading](https://github.com/windyvictor/socratic-book-reading) |
 | 处理研究生涯、导师协作、论文发表或学术职业问题 | [graduate-research-career](https://github.com/windyvictor/graduate-research-career) |
 | 把复杂概念、机制或流程讲清楚 | [clear-explainer](https://github.com/windyvictor/clear-explainer) |
 | 撰写公文或职场材料 | [ai-gongwen-writing](https://github.com/windyvictor/ai-gongwen-writing) |
@@ -54,8 +53,8 @@
 ## 典型组合工作流
 
 - **从一批论文到一篇综述：** `research-paper-reading` → `zettelkasten-notes` → `writing-research-papers`
-- **从研究想法到基金申请：** `research-copilot` → `research-blue-team` → `grant-proposal-ai` → `academic-deai-writing`
-- **从读完一本书到形成写作素材：** `socratic-reading` → `zettelkasten-notes` → `writing-research-papers`
+- **从研究想法到基金申请：** `research-copilot` → `research-blue-team` → `grant-proposal-ai` → `writing-research-papers`
+- **从读完一本书到形成写作素材：** `socratic-book-reading` → `zettelkasten-notes` → `writing-research-papers`
 - **从技术结果到清晰讲解：** `research-copilot` 或 `research-paper-reading` → `clear-explainer`
 - **投稿或申请定稿前核对核心主张：** `writing-research-papers` 或 `grant-proposal-ai` → `research-blue-team`
 
@@ -71,7 +70,7 @@ git clone https://github.com/windyvictor/research-paper-reading.git
 
 把 `research-paper-reading` 换成需要的技能名即可。各仓库 README 中提供具体的安装和使用说明。
 
-感谢访问和 Star。本公开导航页保留整套技能的共同身份与历史，12 个技能则在各自仓库继续更新。
+感谢访问和 Star。本公开导航页保留整套技能的共同身份与历史，11 个技能则在各自仓库继续更新。
 
 ## 许可与历史材料
 
